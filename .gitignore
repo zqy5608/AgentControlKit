@@ -1,0 +1,27 @@
+.DS_Store
+.build/
+.swiftpm/
+.codex/
+**/bin/
+**/obj/
+DerivedData/
+dist/
+xcuserdata/
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcworkspace/xcuserdata/
+*.xcuserstate
+*.swp
+
+# Local credentials, signing material, and environment files
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+*.p12
+*.pfx
+*.cer
+*.mobileprovision
+*.provisionprofile
+*.keystore

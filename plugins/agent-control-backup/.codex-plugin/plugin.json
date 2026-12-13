@@ -1,0 +1,43 @@
+{
+  "name": "agent-control-backup",
+  "version": "0.1.0",
+  "description": "Codex helper for backing up and restoring Codex conversations through AgentControlKit.",
+  "author": {
+    "name": "Qingyi Zhao",
+    "email": "noreply@example.com",
+    "url": "https://github.com/zqy5608/AgentControlKit"
+  },
+  "homepage": "https://github.com/zqy5608/AgentControlKit",
+  "repository": "https://github.com/zqy5608/AgentControlKit",
+  "license": "MIT",
+  "keywords": [
+    "codex",
+    "backup",
+    "conversation",
+    "agent-control"
+  ],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Agent Control Backup",
+    "shortDescription": "Back up and restore Codex conversations from AgentControlKit.",
+    "longDescription": "Adds a Codex skill for backing up one Codex conversation, every conversation under a project, all visible Codex conversations, or restoring a backup point so it can appear in Codex Desktop again by calling the AgentControlKit CLI.",
+    "developerName": "AgentControlKit",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Backup",
+      "Restore",
+      "Archive",
+      "CLI"
+    ],
+    "websiteURL": "https://github.com/zqy5608/AgentControlKit",
+    "privacyPolicyURL": "https://github.com/zqy5608/AgentControlKit",
+    "termsOfServiceURL": "https://github.com/zqy5608/AgentControlKit",
+    "defaultPrompt": [
+      "Back up this Codex conversation.",
+      "Back up Codex conversations for this project.",
+      "Restore a Codex conversation backup.",
+      "Show Codex conversation backup status."
+    ],
+    "brandColor": "#0F766E"
+  }
+}
